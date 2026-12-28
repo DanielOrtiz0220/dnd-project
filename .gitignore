@@ -1,0 +1,52 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local.pem
+*.local.key
+
+# Go builds and test output
+/bin/
+/dist/
+/table
+/table.exe
+*.test
+*.out
+coverage.out
+
+# Browser builds and test output
+node_modules/
+web/dist/
+web/.vite/
+web/.svelte-kit/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# Private game data and SQLite sidecars
+/data/
+/saves/
+/backups/
+/exports/
+/campaigns/
+/private/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+
+# Local model downloads and generation workspace
+/models/
+*.gguf
+*.safetensors
+/generated-assets/
+/prompts/
